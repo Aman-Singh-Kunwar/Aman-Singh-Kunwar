@@ -121,7 +121,7 @@ Departments at Dev Bhoomi Uttarakhand University.
 AI-powered learning platform that transforms PDFs, videos, and web content into summaries, quizzes, flashcards, and mind maps.
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HacktheWinter/ADHYAN.AI)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=flat-square&logo=googlechrome&logoColor=white)](https://adhyan-ai.onrender.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=flat-square&logo=googlechrome&logoColor=white)](https://adhyanai.tech/)
 
 ---
 
